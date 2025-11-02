@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Wearable Sensor Simulator",
+  "description": "A web application that simulates a single wearable sensor reading using Gemini, providing a JSON output with fields for user ID, timestamp, simulation mode, electrodermal activity (EDA), and heart rate (HR).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
